@@ -1,8 +1,8 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/"
+    "/content/mjkwon97-env/:/"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/mjkwon97-env/"
   ]
 }
